@@ -1,0 +1,22 @@
+{
+  "should_trigger": [
+    "add a neon database to the new project through the vercel marketplace, prod and preview only",
+    "provision upstash redis for production and use the shared nonprod one for previews",
+    "set up the staging database branch for acme-notes and wire it to the staging env",
+    "this new app needs postgres: production, a branch per preview, and local via my docker postgres",
+    "create a supabase project for the new app with branching for PRs",
+    "add a D1 database per environment for this worker",
+    "protect the production neon branch and set a 7 day restore window for the new project",
+    "provision the cache with key prefixes per environment so previews don't collide"
+  ],
+  "should_not_trigger": [
+    "my previews have been using the production database for months, map what's shared",
+    "audit all my neon projects for unused branches",
+    "write a migration for the users table",
+    "run migrations automatically on vercel deploys",
+    "rotate the database password that leaked",
+    "create the vercel project",
+    "anonymise production data for staging",
+    "set up local postgres for every project on my machine"
+  ]
+}

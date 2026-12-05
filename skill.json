@@ -1,0 +1,29 @@
+{
+  "name": "data-provision",
+  "title": "Data Provision",
+  "tagline": "Database and cache per environment: production protected, previews isolated, local stays local.",
+  "category": "setup",
+  "version": "1.0.0",
+  "harnesses": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "t3-code"
+  ],
+  "requires": [
+    "provider CLI or hosting CLI",
+    "jq"
+  ],
+  "works_with": [
+    "new-project",
+    "environment-model",
+    "secrets-hygiene",
+    "release-flow"
+  ],
+  "triggers": [
+    "add a database to the new project",
+    "provision Neon for this app",
+    "add Upstash Redis",
+    "set up the staging database"
+  ]
+}
